@@ -8,6 +8,9 @@ Matching two catalogues by raw position only works if both were measured at the 
 
 **Quick install:** `pip install git+https://github.com/RakTikoo/epochmatch` (Python 3.10+; Astropy, NumPy and SciPy). Details under [Install](#install).
 
+
+![epochmatch terminal demo](docs/demo.gif)
+
 ## Demo
 
 `examples/cat_a.csv` holds 6 stars at epoch 2000.0. `examples/cat_b.fits` holds the same field at epoch 2015.5: five of the stars (moved by their proper motions), one star missing, one extra star, and two extra stars planted close to S3.
